@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Andrew Fox about information and data management roles.">
+  <title>Contact | Andrew Fox</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- nav -->
+  <header>
+    <nav class="container">
+      <a class="logo" href="index.html">Andrew Fox</a>
+      <button class="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-title">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Send me a message or download my resume.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- novalidate so my JS does the checking -->
+        <form id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name">
+          <p class="error" id="name-error"></p>
+
+          <label for="email">Email</label>
+          <input type="email" id="email">
+          <p class="error" id="email-error"></p>
+
+          <label for="reason">Reason for reaching out</label>
+          <select id="reason">
+            <option value="">Choose one</option>
+            <option value="Job opportunity">Job opportunity</option>
+            <option value="Question">Question</option>
+            <option value="Other">Other</option>
+          </select>
+          <p class="error" id="reason-error"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message"></textarea>
+          <p class="error" id="message-error"></p>
+
+          <button class="button" type="submit">Send message</button>
+          <p id="success-message" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <h2>Other ways to reach me</h2>
+          <p>Email: <a href="mailto:foxgeospace@gmail.com">foxgeospace@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/andyfoxgeospace">andyfoxgeospace</a></p>
+          <p>GitHub: <a href="https://github.com/Af14009">Af14009</a></p>
+          <a class="button" href="assets/resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <p>&copy; <span id="year">2026</span> Andrew Fox</p>
+    <p>
+      <a href="https://www.linkedin.com/in/andyfoxgeospace">LinkedIn</a>
+      <a href="https://github.com/Af14009">GitHub</a>
+      <a href="https://github.com/Af14009/Andrew_Fox_CA_1040_-E90-_Final_Project">Source code</a>
+      <a href="assets/resume.pdf" download>Resume</a>
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

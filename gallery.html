@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gallery of maps, field work, and data projects by Andrew Fox.">
+  <title>Gallery | Andrew Fox</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- nav -->
+  <header>
+    <nav class="container">
+      <a class="logo" href="index.html">Andrew Fox</a>
+      <button class="menu-button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-title">
+      <div class="container">
+        <h1>Gallery</h1>
+        <p>Pick a category, then click an image to see it larger.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-buttons">
+          <button class="selected" data-category="all">All</button>
+          <button data-category="gis">GIS</button>
+          <button data-category="field">Field</button>
+          <button data-category="software">Data &amp; Software</button>
+        </div>
+
+        <div class="gallery">
+          <figure data-category="gis">
+            <img src="images/gallery/gis-digitizing.jpg" alt="QGIS screenshot of roads and parks being digitized">
+            <figcaption>Digitizing in QGIS</figcaption>
+          </figure>
+          <figure data-category="gis">
+            <img src="images/gallery/gis-elevation-map.jpg" alt="Elevation map of Minnesota from low in blue to high in red">
+            <figcaption>Minnesota elevation map</figcaption>
+          </figure>
+          <figure data-category="field">
+            <img src="images/gallery/field-survey.jpg" alt="Cover of the Itasca SWCD aquatic invasive species report">
+            <figcaption>Field survey report</figcaption>
+          </figure>
+          <figure data-category="field">
+            <img src="images/gallery/field-sensor-check.jpg" alt="Close-up of a sensor on an autonomous vehicle at night">
+            <figcaption>Sensor check</figcaption>
+          </figure>
+          <figure data-category="software">
+            <img src="images/gallery/data-map-dashboard.jpg" alt="Operations desk with map, data and camera views on three monitors">
+            <figcaption>Map dashboard</figcaption>
+          </figure>
+          <figure data-category="software">
+            <img src="images/gallery/data-shuttle-route.jpg" alt="Monitor showing a shuttle route map in an editing tool">
+            <figcaption>Route management</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- popup for bigger images -->
+    <div class="viewer" id="viewer">
+      <button class="close-button" id="close-button">Close</button>
+      <img id="viewer-image" src="images/gallery/gis-digitizing.jpg" alt="">
+      <p id="viewer-caption"></p>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <p>&copy; <span id="year">2026</span> Andrew Fox</p>
+    <p>
+      <a href="https://www.linkedin.com/in/andyfoxgeospace">LinkedIn</a>
+      <a href="https://github.com/Af14009">GitHub</a>
+      <a href="https://github.com/Af14009/Andrew_Fox_CA_1040_-E90-_Final_Project">Source code</a>
+      <a href="assets/resume.pdf" download>Resume</a>
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
