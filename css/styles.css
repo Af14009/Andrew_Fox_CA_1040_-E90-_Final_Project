@@ -1,6 +1,6 @@
-/* Andrew Fox portfolio styles */
+/* Web Development Andrew Fox portfolio styles */
 
-/* colors */
+/* Used colors */
 :root {
   --navy: #1b2a41;
   --green: #2f5d3a;
@@ -12,7 +12,7 @@
   --border: #dddddd;
 }
 
-/* Roboto from Google Fonts, saved in the fonts folder */
+/* I got Roboto from Google Fonts, it is saved in the fonts folder */
 @font-face {
   font-family: "Roboto";
   src: url("../fonts/roboto.woff2") format("woff2");
@@ -67,7 +67,7 @@ a {
   background-color: var(--paper);
 }
 
-/* skip link - only shows when you tab to it */
+/* For the skip link - only shows when you tab to it */
 .skip-link {
   position: absolute;
   left: -999px;
@@ -81,7 +81,7 @@ a {
   padding: 8px;
 }
 
-/* header + nav */
+/*For the header + nav, etc. */
 header {
   background-color: white;
   border-bottom: 3px solid var(--green);
@@ -121,13 +121,13 @@ nav {
   color: var(--green);
 }
 
-/* current page */
+/* For current page */
 .nav-links a.active {
   color: var(--green);
   border-bottom: 3px solid var(--accent);
 }
 
-/* hidden until phone size */
+/* This will be hidden depending on device size */
 .menu-button {
   display: none;
   background-color: var(--navy);
@@ -138,7 +138,7 @@ nav {
   cursor: pointer;
 }
 
-/* home intro */
+/* For the home intro */
 .hero {
   background-color: var(--navy);
   color: white;
@@ -161,7 +161,7 @@ nav {
   margin-bottom: 0;
 }
 
-/* fade in on load */
+/* Cool fade in on load */
 .fade-in {
   animation: fadeIn 1s ease-in;
 }
@@ -175,7 +175,7 @@ nav {
   }
 }
 
-/* title bar on the other pages */
+/*For the title bar on the other pages */
 .page-title {
   background-color: var(--paper);
   padding: 40px 0 20px;
@@ -186,7 +186,7 @@ nav {
   margin-top: 0;
 }
 
-/* buttons */
+/* For buttons */
 .button {
   display: inline-block;
   background-color: var(--accent);
@@ -216,7 +216,7 @@ nav {
   color: var(--navy);
 }
 
-/* cards */
+/*For cards */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -235,7 +235,7 @@ nav {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-/* same height pictures */
+/* For same height pictures */
 .card img {
   width: 100%;
   height: 220px;
@@ -260,7 +260,7 @@ nav {
   grid-template-columns: repeat(2, 1fr);
 }
 
-/* home - what I bring */
+/*For home - what I bring */
 .strengths {
   display: flex;
   gap: 40px;
@@ -271,7 +271,7 @@ nav {
   border-top: 3px solid var(--green);
 }
 
-/* about page */
+/*For the about page */
 .about-intro {
   display: flex;
   gap: 40px;
@@ -304,7 +304,7 @@ nav {
   gap: 60px;
 }
 
-/* gallery page */
+/* For the gallery page */
 .filter-buttons {
   margin-bottom: 25px;
 }
@@ -352,7 +352,7 @@ nav {
   margin-top: 5px;
 }
 
-/* popup viewer */
+/* For the popup viewer */
 .viewer {
   display: none;
   position: fixed;
@@ -387,7 +387,7 @@ nav {
   margin-bottom: 15px;
 }
 
-/* contact page */
+/*For the contact page */
 .contact-layout {
   display: flex;
   gap: 40px;
@@ -444,7 +444,7 @@ textarea {
   font-weight: bold;
 }
 
-/* footer */
+/* For footers */
 footer {
   background-color: var(--navy);
   color: white;
@@ -457,7 +457,7 @@ footer a {
   margin: 0 10px;
 }
 
-/* tablets */
+/* For tablets */
 @media (max-width: 900px) {
   .card-grid,
   .gallery {
@@ -465,7 +465,7 @@ footer a {
   }
 }
 
-/* phones */
+/* For phones */
 @media (max-width: 650px) {
   .menu-button {
     display: block;
