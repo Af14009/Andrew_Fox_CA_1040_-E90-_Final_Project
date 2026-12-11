@@ -1,6 +1,5 @@
-// Contact form check
-// GitHub Pages can't send email, so if everything looks good
-// it opens the visitor's email app with the message filled in.
+// Contact form check, basically makes sure every box is filled in correctly. 
+// GitHub Pages can't send email that I know of, so I want to open the user's mail app
 
 const form = document.getElementById("contact-form");
 const thanks = document.getElementById("success-message");
@@ -18,7 +17,7 @@ form.addEventListener("submit", function (e) {
   const reasonError = document.getElementById("reason-error");
   const messageError = document.getElementById("message-error");
 
-  // reset everything first
+  // This will reset everything first
   nameError.textContent = "";
   emailError.textContent = "";
   reasonError.textContent = "";
@@ -33,7 +32,7 @@ form.addEventListener("submit", function (e) {
     ok = false;
   }
 
-  // basic check: needs an @ and a . after it
+  // basic email address check: needs an @ and a . after it
   if (email.indexOf("@") < 1 || email.lastIndexOf(".") < email.indexOf("@")) {
     emailError.textContent = "Please enter a valid email address.";
     ok = false;
