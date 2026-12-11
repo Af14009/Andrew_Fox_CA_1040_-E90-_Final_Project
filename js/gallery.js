@@ -12,7 +12,7 @@ for (let i = 0; i < buttons.length; i++) {
     }
     this.classList.add("selected");
 
-    // hide anything that isn't in the picked category
+    // This will hide any projects that aren't in the picked category
     for (let k = 0; k < pictures.length; k++) {
       if (category == "all" || pictures[k].dataset.category == category) {
         pictures[k].style.display = "block";
@@ -23,7 +23,7 @@ for (let i = 0; i < buttons.length; i++) {
   });
 }
 
-// popup viewer
+//This adds the popup viewer
 const viewer = document.getElementById("viewer");
 const bigImage = document.getElementById("viewer-image");
 const caption = document.getElementById("viewer-caption");
@@ -34,7 +34,7 @@ for (let i = 0; i < images.length; i++) {
   images[i].addEventListener("click", function () {
     bigImage.src = this.src;
     bigImage.alt = this.alt;
-    caption.textContent = this.nextElementSibling.textContent; // the figcaption
+    caption.textContent = this.nextElementSibling.textContent; // this is the correllated figcaption
     viewer.classList.add("open");
     closeButton.focus();
   });
@@ -44,7 +44,7 @@ closeButton.addEventListener("click", function () {
   viewer.classList.remove("open");
 });
 
-// Esc closes it too
+// Esc will also close the popup window too!
 document.addEventListener("keydown", function (e) {
   if (e.key == "Escape") {
     viewer.classList.remove("open");
