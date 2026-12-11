@@ -1,6 +1,6 @@
 # My Portfolio Website
 
-This is my final project for CA 1040 (front-end web development). It's a 5-page portfolio site about my work in data, GIS, and autonomous vehicle operations. I built it with plain HTML, CSS, and JavaScript, no frameworks.
+This is my final project for CA 1040 (front-end web development). It's a 5-page portfolio site about my work in data, GIS, and autonomous vehicle operations. I built it with plain HTML, CSS, and JavaScript.
 
 ## Pages
 
