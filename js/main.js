@@ -1,11 +1,11 @@
-// menu button for small screens
+// I wanted to add a menu button for small screens
 const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 
 menuButton.addEventListener("click", function () {
   navLinks.classList.toggle("show");
 
-  // so screen readers know if it's open
+  // This will tell screen readers if it's open
   if (navLinks.classList.contains("show")) {
     menuButton.setAttribute("aria-expanded", "true");
   } else {
@@ -13,5 +13,5 @@ menuButton.addEventListener("click", function () {
   }
 });
 
-// keeps the footer year current
+//This simply keeps the footer year current
 document.getElementById("year").textContent = new Date().getFullYear();
